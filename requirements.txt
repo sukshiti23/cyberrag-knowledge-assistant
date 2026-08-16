@@ -1,0 +1,6 @@
+streamlit
+langchain
+langchain-community
+langchain-huggingface
+dotenv
+sentence-transformers

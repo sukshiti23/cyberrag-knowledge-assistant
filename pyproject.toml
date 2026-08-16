@@ -1,0 +1,25 @@
+[project]
+name = "cyberrag"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "sukshiti23", email = "sukshiti2306@gmail.com" }
+]
+requires-python = ">=3.10"
+dependencies = [
+    "faiss-cpu>=1.15.0",
+    "langchain-community>=0.4.2",
+    "langchain-huggingface>=1.2.2",
+    "pypdf>=6.16.1",
+    "sentence-transformers>=5.7.0",
+    "streamlit>=1.61.1",
+    "torchvision>=0.28.0",
+]
+
+[project.scripts]
+cyberrag = "cyberrag:main"
+
+[build-system]
+requires = ["uv_build>=0.12.4,<0.13.0"]
+build-backend = "uv_build"
